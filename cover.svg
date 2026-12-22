@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">7 Tech Companies Currently Hiring in Coimbatore</title>
+<desc id="desc">A productwithsasi career discovery guide featuring seven technology companies in Coimbatore.</desc>
+<rect width="1200" height="630" fill="#f6f8fc"/>
+<circle cx="1080" cy="70" r="250" fill="#e8efff"/>
+<circle cx="1100" cy="570" r="180" fill="#edf3ff"/>
+<rect x="64" y="58" width="1072" height="514" rx="30" fill="#ffffff" stroke="#dfe6f0" stroke-width="2"/>
+<rect x="104" y="100" width="56" height="56" rx="16" fill="#1859dc"/>
+<text x="132" y="138" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="800" fill="#fff">S</text>
+<text x="180" y="137" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="800" fill="#14213b">productwithsasi</text>
+<rect x="104" y="202" width="300" height="42" rx="21" fill="#edf4ff"/>
+<text x="254" y="229" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="2" fill="#1859dc">COIMBATORE • PART 01</text>
+<text x="104" y="330" font-family="Inter,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#14213b">7 Tech Companies</text>
+<text x="104" y="405" font-family="Inter,Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="-2" fill="#1859dc">Currently Hiring</text>
+<text x="104" y="462" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="500" fill="#53627b">Explore opportunities. Find the right career page.</text>
+<g transform="translate(870 205)">
+<rect width="190" height="66" rx="14" fill="#f6f8fc" stroke="#dfe6f0"/>
+<circle cx="34" cy="33" r="10" fill="#1859dc"/><rect x="58" y="24" width="102" height="8" rx="4" fill="#cbd7ea"/><rect x="58" y="39" width="74" height="7" rx="3.5" fill="#e0e7f1"/>
+<rect y="84" width="190" height="66" rx="14" fill="#f6f8fc" stroke="#dfe6f0"/>
+<circle cx="34" cy="117" r="10" fill="#1859dc"/><rect x="58" y="108" width="102" height="8" rx="4" fill="#cbd7ea"/><rect x="58" y="123" width="74" height="7" rx="3.5" fill="#e0e7f1"/>
+<rect y="168" width="190" height="66" rx="14" fill="#f6f8fc" stroke="#dfe6f0"/>
+<circle cx="34" cy="201" r="10" fill="#1859dc"/><rect x="58" y="192" width="102" height="8" rx="4" fill="#cbd7ea"/><rect x="58" y="207" width="74" height="7" rx="3.5" fill="#e0e7f1"/>
+</g>
+<text x="104" y="532" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="600" fill="#53627b">A curated independent guide to local tech opportunities</text>
+</svg>
