@@ -1,0 +1,29 @@
+{
+  "verificationDate": "2026-12-22",
+  "structuralChecks": {
+    "jsonValid": true,
+    "companyCount": 7,
+    "renderedCards": 7,
+    "creatorLinksPresent": true,
+    "externalLinksUseHttps": true,
+    "externalLinksUseNoopener": true,
+    "desktopTwoColumnGrid": true,
+    "mobileSingleColumnGrid": true,
+    "profileImagePresent": true,
+    "coverImage1200x630": true,
+    "statusCounts": {
+      "Currently Hiring": 5,
+      "Recent Openings Listed": 1,
+      "Check Careers Page": 1
+    }
+  },
+  "requestedViewportWidths": [320, 390, 768, 1440],
+  "viewportTestStatus": "Responsive CSS rules and structural layout inspected; browser screenshot, overflow and console checks unavailable because no browser runtime was available.",
+  "linkTestStatus": "Official source pages and selected career endpoints checked through web retrieval; not every destination could be independently live-tested in a browser.",
+  "knownLimitations": [
+    "No headless browser runtime available, so exact viewport screenshots, horizontal overflow and console errors are not independently verified.",
+    "Company logos use company-domain favicon URLs with lettermark fallbacks; remote loading depends on each domain.",
+    "Public office street addresses are only displayed when verifiable; city-only wording is used elsewhere.",
+    "LinkedIn People search links can require sign-in and do not guarantee matching recruiter profiles."
+  ]
+}
